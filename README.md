@@ -36,7 +36,7 @@ sudo apt install -y clang pkg-config libpng-dev zlib1g-dev ffmpeg git
 ## Build on Termux
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mpng-codec.git
+git clone https://github.com/DanzXNatan/mpng-codec.git
 cd mpng-codec
 chmod +x build.sh scripts/test_video.sh
 ./build.sh
